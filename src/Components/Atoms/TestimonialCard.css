@@ -1,0 +1,27 @@
+.testimonial-card {
+  background: #2a1c3b;
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 350px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+}
+
+.stars {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.comment {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.author {
+  opacity: 0.8;
+}

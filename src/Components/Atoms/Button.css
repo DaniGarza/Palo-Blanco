@@ -1,0 +1,13 @@
+.my-button {
+    background-color: #e8ebe5;
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .my-button:hover {
+    background-color: #9fa19c;
+  }

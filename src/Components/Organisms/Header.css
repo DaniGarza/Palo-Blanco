@@ -1,0 +1,32 @@
+
+.header {
+    background-color: #e8ebe5;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    padding: 15px 20px;
+    border-bottom: 1px solid #00000069;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .user-menu {
+    display: flex;
+    align-items: center;
+  }
+  
+.header a {
+  color: #212121;     /* color normal */
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.header a:hover {
+  color: #5d5d5d;     /* cuando pasas el mouse */
+}
+

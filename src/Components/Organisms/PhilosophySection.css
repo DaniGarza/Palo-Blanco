@@ -1,0 +1,53 @@
+.philosophy-section {
+  padding: 100px 8%;
+  background-color: #e8ebe5;
+}
+
+.philosophy-section h2{
+    color: #2c391a ;
+}
+
+.philosophy-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.philosophy-image img {
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.philosophy-label {
+  letter-spacing: 4px;
+  font-size: 0.8rem;
+  color: #6e7c5a;
+}
+
+.philosophy-content h2 {
+  font-size: 3rem;
+  font-weight: 300;
+  margin: 20px 0;
+}
+
+.philosophy-content em {
+  font-style: italic;
+}
+
+.philosophy-content p {
+  margin-bottom: 20px;
+  line-height: 1.7;
+  color: #555;
+}
+
+@media (max-width: 900px) {
+  .philosophy-container {
+    grid-template-columns: 1fr;
+  }
+
+  .philosophy-content h2 {
+    font-size: 2.2rem;
+  }
+}

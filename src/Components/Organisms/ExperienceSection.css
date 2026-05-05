@@ -1,0 +1,33 @@
+.experience {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 500px;
+  background-color: #e8ebe5;
+}
+
+.experience-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem;
+  color: #6e7c5a;
+}
+
+.experience-text h2{
+    font-size: 3rem;
+  font-weight: 300;
+  margin: 20px 0;
+    color: #2c391a;
+}
+
+.experience-image {
+  border-radius: 7%;
+  background-image: url("https://res.cloudinary.com/dar4sosqu/image/upload/v1773245019/Captura_de_pantalla_2026-03-11_100326_imywhh.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.benefits h2{
+ color: #202020;
+;
+}

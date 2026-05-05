@@ -1,0 +1,12 @@
+.testimonials-section {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.testimonials-grid {
+  margin-top: 3rem;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}

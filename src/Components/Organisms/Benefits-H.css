@@ -1,0 +1,40 @@
+.hero_b {
+  width: auto;
+  height: 85vh;
+  margin-left: calc(-50vw + 50%);
+  background-image: url("https://res.cloudinary.com/dar4sosqu/image/upload/v1777566270/Gemini_Generated_Image_v6v20jv6v20jv6v2_zmnoua.png"); /* tu imagen */
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay-b {
+  max-width: 600px;
+  margin-left: 80px;
+  color: white;
+}
+
+.hero-overlay-b h1 {
+  font-size: 64px;
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+.hero-overlay-b span {
+  font-style: italic;
+}
+
+.hero-overlay-b p {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.hero-btn {
+  margin-top: 30px;
+  padding: 14px 28px;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+}
