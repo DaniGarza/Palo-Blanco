@@ -9,6 +9,7 @@ import NP from './Components/Pages/NP';
 import VerPublicacion from './Components/Pages/Publicaion';
 import Beneneficios from './Components/Pages/Beneficios';
 import Nosotros from './Components/Pages/Nosotros';
+import Cart from './Components/Pages/Cart';
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
         <Route path="/np" element={<Beneneficios />} />
         <Route path="/publicacion" element={<VerPublicacion />} />
         <Route path="/nosotros" element={<Nosotros />} />
+        <Route path="/cart" element={<Cart />} />
         {/* Otras rutas */}
       </Routes>
     </Router>

@@ -1,39 +1,73 @@
-.form-side {
-    flex: 1;
-    margin-top: -70px;
-    height: 160vh;
-    padding: 250px 270px;
-    background-color: #0a0a0a;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  h2 {
-    text-align: center;
-    color: #8a2be2;
-    margin-bottom: 30px;
-  }
-  
-  form {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-  
-  .register-link {
-    text-align: center;
-    margin-top: 15px;
-  }
-  
-  .register-link a {
-    color: #8a2be2;
-    text-decoration: none;
-  }
-  
-  .register-link a:hover {
-    text-decoration: underline;
-    color: #5e2693;
-  }
-  
+/* PAGINA */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(rgba(232,235,229,0.9), rgba(232,235,229,0.9)),
+    url("/plant-bg.jpg"); /* opcional */
+
+  background-size: cover;
+}
+
+/* CARD */
+.login-card {
+  background: #e8ebe5;
+  padding: 45px;
+  border-radius: 20px;
+  width: 380px;
+
+  box-shadow: 0 25px 60px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* TITULOS */
+.login-title {
+  font-weight: 500;
+  color: #465235;
+}
+
+.login-subtitle {
+  font-size: 0.9rem;
+  color: #7b866a;
+  margin-bottom: 25px;
+}
+
+/* LINK */
+.register-link {
+  margin-top: 15px;
+}
+
+.register-link a {
+  color: #6e7c5a;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  opacity: 0.7;
+}
+
+/* INPUTS */
+.correo-form input,
+.contrasena-form input {
+  background-color: #e8ebe5;
+  border: 1px solid #465235;
+  color: #465235;
+}
+
+/* LABELS */
+.correo-form label,
+.contrasena-form label {
+  color: #465235;
+  font-weight: 500;
+}
+
+.login-button{
+  background-color:#465235;
+}
+
+.login-button:hover {
+  background-color: #6e7c5a;
+}

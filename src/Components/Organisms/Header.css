@@ -30,3 +30,29 @@
   color: #5d5d5d;     /* cuando pasas el mouse */
 }
 
+.icon-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #465235;
+  font-size: 1rem;
+  position: relative;
+}
+
+
+.icon-btn svg {
+  font-size: 1.8rem;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #6e7c5a;
+  color: white;
+  font-size: 0.7rem;
+  border-radius: 50%;
+  padding: 3px 6px;
+}
+

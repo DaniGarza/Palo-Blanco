@@ -1,73 +1,107 @@
 import { useState } from 'react';
 import FormGroup from '../Molecules/FormGrup';
 import Button from '../Atoms/ButtonTemp';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import "./FormLogin.css"; // reutilizamos el mismo estilo
 
-const FormRegistrer = () => {
+const FormRegister = () => {
+
+  const navigate = useNavigate();
+
   const [formData, setFormData] = useState({
     nombre: '',
-    apellidos: '',
-    username: '',
     correo: '',
-    contrasena: '',
-    fotoPerfil: null
+    contrasena: ''
   });
 
   const handleChange = (e) => {
-    const { name, value, files } = e.target;
-    if (files) {
-      setFormData({ ...formData, [name]: files[0] });
-    } else {
-      setFormData({ ...formData, [name]: value });
-    }
+    const { name, value } = e.target;
+    setFormData(prev => ({ ...prev, [name]: value }));
   };
 
   const handleSubmit = async (e) => {
-  e.preventDefault();
-  const data = new FormData();
-  data.append('username', formData.username);
-  data.append('email', formData.correo);
-  data.append('password', formData.contrasena);
-  if (formData.fotoPerfil) {
-    data.append('avatar', formData.fotoPerfil);
-  }
+    e.preventDefault();
 
-  try {
-    const response = await fetch('http://localhost:5005/api/users/register', {
-      method: 'POST',
-      body: data
-    });
+    try {
+      const response = await fetch('http://localhost:5005/api/users/register', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          username: formData.nombre,
+          email: formData.correo,
+          password: formData.contrasena
+        })
+      });
 
-    const result = await response.json();
-    if (response.ok) {
-      alert('Registro exitoso');
-    } else {
-      alert(`Error: ${result.error}`);
+      const result = await response.json();
+
+      if (response.ok) {
+        alert('Cuenta creada 🌿');
+        navigate('/login');
+      } else {
+        alert(result.error || 'Error al registrar');
+      }
+
+    } catch (error) {
+      console.error(error);
+      alert('Error de conexión');
     }
-  } catch (error) {
-    console.error(error);
-    alert('Error en el registro');
-  }
-};
+  };
 
   return (
-    <div className="form-side">
-      <h2>Regístrate</h2>
-      <form onSubmit={handleSubmit}>
-        <FormGroup label="Nombre" type="text" id="nombre" name="nombre" onChange={handleChange} value={formData.nombre} />
-        <FormGroup label="Apellidos" type="text" id="apellidos" name="apellidos" onChange={handleChange} value={formData.apellidos} />
-        <FormGroup label="Usuario" type="text" id="username" name="username" onChange={handleChange} value={formData.username} />
-        <FormGroup label="Correo" type="email" id="correo" name="correo" onChange={handleChange} value={formData.correo} />
-        <FormGroup label="Contraseña" type="password" id="contrasena" name="contrasena" onChange={handleChange} value={formData.contrasena} />
-        <FormGroup label="Foto de perfil" type="file" accept="image/*" id="fotoPerfil" name="fotoPerfil" onChange={handleChange} />
-        <Button type="submit">Registrarse</Button>
+    <div className="login-page">
 
-        <div className="login-link">
-          <Link to="/login">¿Ya tienes cuenta? Bienvenido</Link>
-        </div>
-      </form>
+      <div className="login-card">
+
+        <h2 className="login-title">Crear cuenta</h2>
+        <p className="login-subtitle">
+          Únete a la experiencia Palo Blanco
+        </p>
+
+        <form onSubmit={handleSubmit}>
+
+          <FormGroup
+            className="form-group"
+            label="Nombre"
+            type="text"
+            name="nombre"
+            onChange={handleChange}
+          />
+
+          <FormGroup
+            className="form-group"
+            label="Correo"
+            type="email"
+            name="correo"
+            onChange={handleChange}
+          />
+
+          <FormGroup
+            className="form-group"
+            label="Contraseña"
+            type="password"
+            name="contrasena"
+            onChange={handleChange}
+          />
+
+          <Button className="login-button" type="submit">
+            Crear cuenta
+          </Button>
+
+          <div className="register-link">
+            <Link to="/login">
+              ¿Ya tienes cuenta? Inicia sesión
+            </Link>
+          </div>
+
+        </form>
+
+      </div>
+
     </div>
   );
 };
 
-export default FormRegistrer;
+export default FormRegister;

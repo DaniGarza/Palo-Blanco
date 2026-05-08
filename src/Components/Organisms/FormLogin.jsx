@@ -6,6 +6,7 @@ import { Link, useNavigate } from 'react-router-dom';
 
 const Formlogin = () => {
   const navigate = useNavigate();
+
   const [formData, setFormData] = useState({
     correo: '',
     contrasena: ''
@@ -22,9 +23,7 @@ const Formlogin = () => {
     try {
       const response = await fetch('http://localhost:5005/api/users/login', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           email: formData.correo,
           password: formData.contrasena
@@ -34,30 +33,38 @@ const Formlogin = () => {
       const result = await response.json();
 
       if (response.ok) {
-        alert('Login exitoso');
-        // Redirigir al home o dashboard
         navigate('/');
       } else {
-        alert(`Error: ${result.message || 'Error al iniciar sesión'}`);
+        alert(result.message);
       }
     } catch (error) {
-      console.error(error);
       alert('Error de conexión');
     }
   };
 
   return (
-    <div className="form-side">
-      <h2>Bienvenido</h2>
-      <form onSubmit={handleSubmit}>
-        <FormGroup label="Correo" type="email" id="correo" name="correo" onChange={handleChange} />
-        <FormGroup label="Contraseña" type="password" id="contrasena" name="contrasena" onChange={handleChange} />
-        <Button type="submit">Iniciar</Button>
+    <div className="login-page">
 
-        <div className="register-link">
-          <Link to="/registrer">¿Aún no tienes cuenta? Regístrate</Link>
-        </div>
-      </form>
+      <div className="login-card">
+
+        <h2 className="login-title">Bienvenido a Palo Blanco</h2>
+        <p className="login-subtitle">Inicia sesión para continuar</p>
+
+        <form onSubmit={handleSubmit}>
+          <FormGroup className="correo-form" label="Correo" type="email" name="correo" onChange={handleChange}/>
+          <FormGroup className="contrasena-form" label="Contraseña" type="password" name="contrasena" onChange={handleChange}/>
+
+          <div>
+            <Button className="login-button" type="submit">Iniciar sesión</Button>
+          </div>
+
+          <div className="register-link">
+            <Link to="/registrer">Crear una cuenta</Link>
+          </div>
+        </form>
+
+      </div>
+
     </div>
   );
 };

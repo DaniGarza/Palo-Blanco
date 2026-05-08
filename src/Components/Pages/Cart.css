@@ -1,0 +1,170 @@
+.cart-page {
+  padding: 60px 8%;
+  background: #e8ebe5;
+  min-height: 100vh;
+}
+
+.cart-title {
+  color: #465235;
+  margin-bottom: 40px;
+}
+
+.cart-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  color: #465235;
+}
+
+/* ---------- ITEMS ---------- */
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  background: #e8ebe5;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.cart-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.cart-info h4 {
+  color: #465235;
+}
+
+.cart-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.remove {
+  background: transparent;
+  border: none;
+  color: #465235;
+  cursor: pointer;
+}
+.remove:hover{
+  background: transparent;
+  border: none;
+  color: #e8ebe5;
+  cursor: pointer;
+  background-color: #465235;
+}
+
+.quantity-input {
+  width: 60px;
+  padding: 6px;
+  border: 1px solid #e8ebe5;
+  border-radius: 8px;
+  background: #e8ebe5;
+  color: #465235;
+}
+
+/* ---------- SUMMARY ---------- */
+
+.cart-summary {
+  background: #e8ebe5;
+  padding: 30px;
+  border-radius: 20px;
+  height: fit-content;
+  color: #465235;
+
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  color: #465235;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #465235;
+}
+
+.checkout-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #465235;
+  color: #e8ebe5;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  background: #6e7c5a;
+}
+
+/* ---------- RECOMMENDATIONS ---------- */
+
+.recommendations {
+  margin-top: 60px;
+
+}
+
+.recommendations-title {
+  color: #465235;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.product-card {
+  background: #e8ebe5;
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+  color: #465235;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+  width: 220px;
+  height: auto;
+  object-fit: cover;
+}
+
+.product-card h4 {
+  color: #465235;
+}
+
+.product-card button {
+  margin-top: 10px;
+  background: #465235;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 40%;
+}

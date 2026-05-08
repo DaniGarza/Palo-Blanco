@@ -7,7 +7,7 @@
   }
   
   .form-group label {
-    color: #8a2be2;
+    color: #465235;
     font-size: 1rem;
     font-weight: 500;
   }
@@ -27,6 +27,6 @@
   }
   
   .form-group input:focus {
-    border: 1px solid #8a2be2;
+    border: 1px solid #465235;
     background-color: rgba(255,255,255,0.15);
   }

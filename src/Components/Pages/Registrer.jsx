@@ -1,17 +1,15 @@
+import Header from "../Organisms/Header";
 import RegisterForm from "../Organisms/FormRegistrer";
 import "./Registrer.css"; 
+import Footer from "../Organisms/Footer";
 
 const Registrer = () => {
   return (
-    
-    <div className="container-fluid">
-      <div className="image-side">
-        <img className="side" src="/imagenes/glitch.gif" alt="side" />
-      </div>
-      <div>
+    <body>
+      <Header />
       <RegisterForm />
-      </div>
-    </div>
+      <Footer />
+    </body>
   );
 };
 
